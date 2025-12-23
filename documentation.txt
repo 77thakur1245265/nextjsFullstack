@@ -1,0 +1,10 @@
+					MODEL (Mongoose, bcryptjs)
+
+	User			Video
+
+email			    title
+passowrd		    description
+_id			    videoUrl
+createdAt		    thumbnail
+updatedAt		    controls
+			    transformation(height, width , quality)
